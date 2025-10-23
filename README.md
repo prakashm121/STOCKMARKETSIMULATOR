@@ -17,7 +17,6 @@ Typical extensions you can add:
 - Order matching between buy and sell orders
 - Time-series price simulation or market events
 - Portfolio valuation and reporting
-- A UI (web or GUI) that interacts with the core simulation
 
 ## Features
 
